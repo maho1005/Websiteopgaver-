@@ -1,0 +1,73 @@
+@font-face {
+  font-family: "Zalando";
+  src: url("fonts/ZalandoSansExpanded-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("fonts/RobotoSlab-Regular.ttf") format("truetype");
+}
+
+body {
+  background-color: rgb(176, 202, 225);
+  line-height: 1.6;
+  font-family: "Roboto", serif;
+}
+
+h1,
+h2,
+h3 {
+  background-color: rgb(136, 161, 184);
+  padding: 20px;
+  border-radius: 12px;
+  font-family: "Zalando", sans-serif;
+}
+
+p {
+  font-family: "Roboto", serif;
+}
+
+img {
+  width: 100%;
+  margin: 0;
+  border-radius: 12px;
+}
+
+.button {
+  background: rgb(136, 161, 184);
+  padding: 10px 16px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  display: inline-block;
+}
+
+.knap {
+  display: inline-block;
+  background-color: rgb(136, 161, 184);
+  color: rgb(0, 0, 0);
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-family: "Zalando", sans-serif;
+  margin-top: 10px;
+}
+
+.rotate {
+  transform: rotate(90deg);
+  width: 80%;
+  display: block;
+  margin: -40px auto;
+}
+
+dl {
+  border-style: solid;
+  border-radius: 25px;
+  padding: 10px 0px 10px 20px;
+}
+
+.udseendeh2 {
+  padding-bottom: 35px;
+}
+
+.menu {
+  background-color: rgb(136, 161, 184);
+}
